@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Poulet Rôti",
+    "price": "2500fr",
+    "desc": "Poulet tendre rôti aux herbes, accompagné de frites dorées",
+    "img": "src/assets/images/delicious-indian-food-tray-high-angle.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Risotto",
+    "price": "2000fr",
+    "desc": "Riz crémeux au parmesan et champignons sauvages",
+    "img": "src/assets/images/side-view-meat-stew-lamb-stew-with-fried-onion-dried-fruits-with-rice-plate.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Okok",
+    "price": "3000fr",
+    "desc": "Plat traditionnel aux feuilles d’okok et pâte d’arachide",
+    "img": "src/assets/images/side-view-sour-pilaf-lamb-stew-with-fried-onion-dried-fruits-chestnuts-cake-plate (1).jpg"
+  },
+  {
+    "id": 4,
+    "title": "Sanga",
+    "price": "1500fr",
+    "desc": "Banane plantain mijotée avec viande tendre",
+    "img": "src/assets/images/top-view-vegetable-soup-with-meat-inside-plate-grey.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Burger Spécial",
+    "price": "3500fr",
+    "desc": "Double steak, fromage fondant et sauce maison",
+    "img": "src/assets/images/delicious-indian-food-tray-high-angle.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Pizza Royale",
+    "price": "4000fr",
+    "desc": "Pizza garnie au fromage, jambon et olives noires",
+    "img": "src/assets/images/side-view-meat-stew-lamb-stew-with-fried-onion-dried-fruits-with-rice-plate.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Brochettes",
+    "price": "2000fr",
+    "desc": "Brochettes de bœuf marinées aux épices locales",
+    "img": "src/assets/images/side-view-sour-pilaf-lamb-stew-with-fried-onion-dried-fruits-chestnuts-cake-plate (1).jpg"
+  },
+  {
+    "id": 8,
+    "title": "Salade Fraîcheur",
+    "price": "1200fr",
+    "desc": "Salade colorée aux légumes croquants et vinaigrette légère",
+    "img": "src/assets/images/top-view-vegetable-soup-with-meat-inside-plate-grey.jpg"
+  }
+]
